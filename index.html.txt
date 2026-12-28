@@ -1,13 +1,154 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Website</title>
-</head>
-<body>
-    <h1>Welcome to My Website!</h1>
-    <p>This is my first free public website.</p>
-    <button onclick="alert('Hello!')">
-        Click Me
-    </button>
-</body>
-</html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GiftVault | Gift Card Manager</title>
+
+<style>
+:root {
+    --bg: #0b1020;
+    --panel: #151c30;
+    --border: #29334c;
+    --text: #f8fafc;
+    --muted: #9ca9c3;
+    --accent: #a78bfa;
+    --green: #34d399;
+    --red: #fb7185;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.logo span { color: var(--accent); }
+
+.subtitle {
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+button {
+    background: var(--accent);
+    color: #101020;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+button:hover { opacity: .9; }
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.card, .panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 27px;
+}
+
+.green { color: var(--green); }
+.red { color: var(--red); }
+
+.panel { margin-bottom: 25px; }
+
+.panel h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.field label {
+    display: block;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    background: #0e1527;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 12px;
+    color: white;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid var(--accent);
+}
+
+.form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+}
+
+.secondary {
+    background: #303a53;
+    color: white;
+}
+
+.toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.toolbar input { flex: 1; }
+
+.table-wrap { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width:
